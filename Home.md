@@ -2,4 +2,5 @@
 
 ## Example Output Videos
 
-[13MeV proton irradiated steel](https://github.com/BenPalmer1983/activitypy/wiki/Example-Output-Videos---13-MeV-Proton-Irradiated-Steel)
+[36MeV proton irradiated iron](https://github.com/BenPalmer1983/activitypy/wiki/Example-output-videos-36-MeV-proton-irradiated-iron)
+[13MeV proton irradiated steel](https://github.com/BenPalmer1983/activitypy/wiki/Example-output-videos-13-MeV-proton-irradiated-steel)
